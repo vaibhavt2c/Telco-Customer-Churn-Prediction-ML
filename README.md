@@ -1,6 +1,6 @@
 Problem Statement
 Telecommunications providers face high revenue loss from customer churn—the rate at which subscribers cancel their service. Because acquiring a new customer costs significantly more than retaining an existing one, reacting after a customer cancels is ineffective.
-
+Dataset [Url](https://data.mendeley.com/datasets/phsxg9ssrf/1)
 Using the IBM Telco Customer Churn dataset (7,043 subscribers across 21 demographic, account, financial, and service features), this project aims to build an explainable machine learning system that predicts the probability of a customer churning within the next month and identifies the primary drivers behind attrition, enabling retention teams to intervene proactively with targeted offers.
 # Telco Customer Churn Prediction — Project Roadmap
 
